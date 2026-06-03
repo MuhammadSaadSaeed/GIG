@@ -12,7 +12,7 @@ from motor.motor_asyncio import AsyncIOMotorClient
 from pydantic import BaseModel
 
 DEFAULT_MEDIANS = {"Lahore": 2800, "Karachi": 3200, "Islamabad": 3600}
-client = AsyncIOMotorClient(os.getenv("MONGODB_URI", "mongodb://localhost:27017/fairgig_db"))
+client = AsyncIOMotorClient(os.getenv("MONGODB_URI", "mongodb://127.0.0.1:27017/fairgig_db"))
 earnings_collection = client["fairgig_db"]["earnings"]
 
 
